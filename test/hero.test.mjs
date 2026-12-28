@@ -14,7 +14,8 @@ test("renders the banner in both themes with the shared tokens", () => {
     assert.match(svg, /^<svg xmlns="http:\/\/www\.w3\.org\/2000\/svg"/);
     assert.match(svg, /<\/svg>\s*$/);
     assert.equal(svg.match(/<svg\b/g).length, 1);
-    assert.match(svg, /I build interfaces/);
+    assert.match(svg, /FULL-STACK ENGINEER/);
+    assert.match(svg, /I build web apps/);
     assert.ok(svg.includes(THEMES[themeName].bg));
     assert.ok(svg.includes(THEMES[themeName].accent));
     assert.doesNotMatch(svg, /undefined|NaN/);
@@ -34,10 +35,9 @@ test("rejects unknown themes instead of falling back silently", () => {
 */
 test("every claim the banner makes is also readable as text", () => {
   const spokenForByText = [
-    "I build interfaces",
-    "complex",
-    "feel clear",
-    "Frontend engineer",
+    "I build web apps that make complex tasks feel simple.",
+    "Full-Stack Engineer",
+    "全栈工程师",
     "UNSW Computer Science and Information Technology",
     ...marquee,
   ];

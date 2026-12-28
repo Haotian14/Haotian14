@@ -9,13 +9,13 @@
 <h1 align="center">Haotian Luo · Hart</h1>
 
 <p align="center">
-  <b>Frontend engineer</b> — I build interfaces that make complex feel clear.
+  <b>Full-Stack Engineer</b> — I build web apps that make complex tasks feel simple.
 </p>
 
 <p align="center">
   A UNSW Computer Science and Information Technology graduate, now focused on turning<br>
   ambitious product ideas into reliable, polished web experiences.<br>
-  前端工程师 · 关注从交互到服务、从体验到工程质量的完整链路。
+  全栈工程师 · 从前端交互到后端服务，兼顾用户体验与系统可靠性。
 </p>
 
 <p align="center">
@@ -29,10 +29,10 @@
 
 ## Journey
 
-### Frontend Engineer — Product & Platform Development
+### Full-Stack Engineer — Product & Platform Development
 
-Building production web experiences with React, Vue and TypeScript — from complex
-interaction flows to performance, testing and release quality.
+I build interfaces with React, Vue and TypeScript, and develop the APIs and
+services behind them with Node.js and Spring Boot.
 
 ### Master of Information Technology — UNSW Sydney, 2024–2025
 
@@ -54,9 +54,9 @@ delivery.
 
 ## How I work
 
-I enjoy the part of frontend work where the answer is not simply "build the screen" —
-clarifying fuzzy requirements, modelling complicated state, protecting the main user
-flow, and making the final experience feel effortless.
+I like to follow a feature through the whole stack. If someone clicks Save twice on
+a slow connection, the interface should tell them what happened and the service
+should apply the change only once.
 
 | Think in systems | Ship with evidence | Stay close to users |
 | :--- | :--- | :--- |
@@ -64,9 +64,9 @@ flow, and making the final experience feel effortless.
 
 ### Tools I reach for
 
-| Interface | Craft | Platform |
-| :--- | :--- | :--- |
-| `React` `TypeScript` `Vue 3` `JavaScript` | `Vite` `Umi` `Ant Design` `ECharts` | `Node.js` `Spring Boot` `Docker` `GitHub Actions` |
+| Interface | UI tooling | Backend | Delivery |
+| :--- | :--- | :--- | :--- |
+| `React` `TypeScript` `Vue 3` `JavaScript` | `Vite` `Umi` `Ant Design` `ECharts` | `Node.js` `Spring Boot` | `Docker` `GitHub Actions` |
 
 Alongside the libraries, the parts I keep sharpening: `Design systems` `Interaction craft`
 `Performance` `Testing` `Accessibility`.
@@ -139,9 +139,9 @@ holds still under `prefers-reduced-motion`. Refreshed every 12 hours.
 
 ## What's next
 
-**Still learning. Still shipping.** I'm especially interested in ambitious frontend
-systems, AI-native products, and the craft of turning complex tools into interfaces
-people actually enjoy using. If you're working on something along those lines, I'd like
+**Still learning. Still shipping.** I'm especially interested in building AI-native
+products across the stack, from the services that power them to the interfaces
+people use every day. If you're working on something along those lines, I'd like
 to hear about it.
 
 - **Email** — [luohaotian0616@gmail.com](mailto:luohaotian0616@gmail.com)

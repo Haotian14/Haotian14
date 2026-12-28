@@ -24,8 +24,9 @@ export const marquee = [
   "React",
   "TypeScript",
   "Vue 3",
-  "Design systems",
-  "Interaction craft",
+  "Node.js",
+  "Spring Boot",
+  "Docker",
   "Performance",
   "Testing",
   "Accessibility",
@@ -44,7 +45,7 @@ export function renderHero(themeName) {
   const theme = resolveTheme(themeName);
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="hero-title">
-  <title id="hero-title">Haotian Luo — I build interfaces that make complex feel clear</title>
+  <title id="hero-title">Haotian Luo — I build web apps that make complex tasks feel simple.</title>
   <defs>
     <pattern id="hero-grain" width="26" height="26" patternUnits="userSpaceOnUse">
       <path d="M26 0H0V26" fill="none" stroke="${theme.line}" stroke-opacity="${theme.gridOpacity}" />
@@ -61,13 +62,13 @@ export function renderHero(themeName) {
   <rect x="0.75" y="0.75" width="${W - 1.5}" height="${H - 1.5}" rx="17.25" fill="none" stroke="${theme.line}" stroke-opacity="${theme.lineOpacity}" />
 
   <circle cx="${GUTTER + 4}" cy="72" r="4.5" fill="${theme.accentBright}" />
-  <text x="${GUTTER + 20}" y="76" font-family="${FONT_MONO}" font-size="11.5" letter-spacing="2.4" fill="${theme.accent}">FRONTEND ENGINEER · INDEPENDENT BUILDER</text>
+  <text x="${GUTTER + 20}" y="76" font-family="${FONT_MONO}" font-size="11.5" letter-spacing="2.4" fill="${theme.accent}">FULL-STACK ENGINEER · INDEPENDENT BUILDER</text>
   <text x="${W - GUTTER}" y="76" text-anchor="end" font-family="${FONT_MONO}" font-size="11" letter-spacing="1.4" fill="${theme.muted}">01 / PROFILE</text>
 
   <g font-family="${FONT_DISPLAY}" font-size="54" fill="${theme.ink}">
-    <text x="${GUTTER}" y="164">I build interfaces</text>
+    <text x="${GUTTER}" y="164">I build web apps</text>
     <text x="${GUTTER}" y="226">that make <tspan font-style="italic" fill="${theme.accent}">complex</tspan></text>
-    <text x="${GUTTER}" y="288">feel clear.</text>
+    <text x="${GUTTER}" y="288">tasks feel simple.</text>
   </g>
 
 ${paragraph(
@@ -84,7 +85,7 @@ ${paragraph(
     <rect x="28" y="28" width="94" height="94" rx="14" fill="${theme.sunken}" stroke="${theme.line}" stroke-opacity="${theme.lineOpacity}" />
     <text x="75" y="90" text-anchor="middle" font-family="${FONT_DISPLAY}" font-size="38" fill="${theme.accent}">HL.</text>
     <text x="142" y="54" font-family="${FONT_MONO}" font-size="11" letter-spacing="2" fill="${theme.muted}">SYD / CN</text>
-${paragraph(["Based between product", "thinking and frontend", "engineering."], {
+${paragraph(["I build the interfaces", "people use and the", "services behind them."], {
   x: 142,
   y: 82,
   leading: 20,

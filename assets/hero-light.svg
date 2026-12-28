@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="hero-title">
-  <title id="hero-title">Haotian Luo — I build interfaces that make complex feel clear</title>
+  <title id="hero-title">Haotian Luo — I build web apps that make complex tasks feel simple.</title>
   <defs>
     <pattern id="hero-grain" width="26" height="26" patternUnits="userSpaceOnUse">
       <path d="M26 0H0V26" fill="none" stroke="#191917" stroke-opacity="0.05" />
@@ -16,13 +16,13 @@
   <rect x="0.75" y="0.75" width="1198.5" height="428.5" rx="17.25" fill="none" stroke="#191917" stroke-opacity="0.14" />
 
   <circle cx="76" cy="72" r="4.5" fill="#CC785C" />
-  <text x="92" y="76" font-family="DM Mono, ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5" letter-spacing="2.4" fill="#A8492A">FRONTEND ENGINEER · INDEPENDENT BUILDER</text>
+  <text x="92" y="76" font-family="DM Mono, ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5" letter-spacing="2.4" fill="#A8492A">FULL-STACK ENGINEER · INDEPENDENT BUILDER</text>
   <text x="1128" y="76" text-anchor="end" font-family="DM Mono, ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" letter-spacing="1.4" fill="#7C7A71">01 / PROFILE</text>
 
   <g font-family="Newsreader, Iowan Old Style, Georgia, serif" font-size="54" fill="#191917">
-    <text x="72" y="164">I build interfaces</text>
+    <text x="72" y="164">I build web apps</text>
     <text x="72" y="226">that make <tspan font-style="italic" fill="#A8492A">complex</tspan></text>
-    <text x="72" y="288">feel clear.</text>
+    <text x="72" y="288">tasks feel simple.</text>
   </g>
 
     <text x="72" y="332" font-family="Inter, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14.5" fill="#45433C">Haotian Luo — a UNSW Computer Science and Information Technology</text>
@@ -34,9 +34,9 @@
     <rect x="28" y="28" width="94" height="94" rx="14" fill="#EAE7DB" stroke="#191917" stroke-opacity="0.14" />
     <text x="75" y="90" text-anchor="middle" font-family="Newsreader, Iowan Old Style, Georgia, serif" font-size="38" fill="#A8492A">HL.</text>
     <text x="142" y="54" font-family="DM Mono, ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" letter-spacing="2" fill="#7C7A71">SYD / CN</text>
-    <text x="142" y="82" font-family="Inter, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13.5" fill="#45433C">Based between product</text>
-    <text x="142" y="102" font-family="Inter, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13.5" fill="#45433C">thinking and frontend</text>
-    <text x="142" y="122" font-family="Inter, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13.5" fill="#45433C">engineering.</text>
+    <text x="142" y="82" font-family="Inter, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13.5" fill="#45433C">I build the interfaces</text>
+    <text x="142" y="102" font-family="Inter, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13.5" fill="#45433C">people use and the</text>
+    <text x="142" y="122" font-family="Inter, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13.5" fill="#45433C">services behind them.</text>
     <g transform="translate(28 156)">
       <rect width="320" height="38" rx="19" fill="none" stroke="#CC785C" stroke-opacity="0.45" />
       <circle cx="22" cy="19" r="4" fill="#CC785C" />
@@ -45,5 +45,5 @@
   </g>
 
   <line x1="72" y1="392" x2="1128" y2="392" stroke="#191917" stroke-opacity="0.14" />
-  <text x="72" y="412" font-family="DM Mono, ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" letter-spacing="1.2" fill="#7C7A71">React  ·  TypeScript  ·  Vue 3  ·  Design systems  ·  Interaction craft  ·  Performance  ·  Testing  ·  Accessibility</text>
+  <text x="72" y="412" font-family="DM Mono, ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" letter-spacing="1.2" fill="#7C7A71">React  ·  TypeScript  ·  Vue 3  ·  Node.js  ·  Spring Boot  ·  Docker  ·  Performance  ·  Testing  ·  Accessibility</text>
 </svg>
